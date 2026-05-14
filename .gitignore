@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+datalake/
+datamarts/inverted_index_folders/
+metadata.db
